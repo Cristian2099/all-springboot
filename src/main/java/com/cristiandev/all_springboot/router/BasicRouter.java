@@ -12,7 +12,6 @@ public class BasicRouter {
 
     @GetMapping("/greetings")
     public GreetingDTO greeting() {
-
         return new GreetingDTO(count.getAndIncrement(), "Hello, World!");
     }
 }
