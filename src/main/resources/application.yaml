@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: all-springboot
+
+  datasource:
+    url: "jdbc:postgresql://localhost:5432/db_cualquiera" #por ahora
+    username: usuariox #por ahora
+    password: passwordx #por ahora
+    driver-class-name: org.postgresql.Driver #por ahora
+
